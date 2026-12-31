@@ -22,7 +22,7 @@
     </div>
     <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
-    <div align= "center"> <a href=https://www.instagram.com/jeon_min_je/> <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white&link=https://www.instagram.com/jeon_min_je/"> </a>
+    <div align= "center"> <a href=https://www.instagram.com/rs_minje/> <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white&link=https://www.instagram.com/jeon_min_je/"> </a>
          <a href=mailto:jeonworkspace@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=Gmail&logoColor=white&link=mailto:jeonworkspace@gmail.com"> </a>
         <a href=https://www.linkedin.com/in/min-je-jeon-477496384> <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/min-je-jeon-477496384"> </a>
           </div>  <br> 
